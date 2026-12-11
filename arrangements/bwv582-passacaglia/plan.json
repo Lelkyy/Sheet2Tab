@@ -1,0 +1,166 @@
+{
+  "title": "Passacaglia and Fugue in C minor, BWV 582",
+  "bpm": 66,
+  "credit": "notes from the Mutopia Project (piece 741, typeset by Urs Metzger from the C. F. Peters edition), public domain",
+  "notes": [
+    "Four players: guitar 1 plays the soprano, guitar 2 the alto, guitar 3 the tenor and the lower manual voice, and the bass guitar the organ's pedal line.",
+    "Everything sounds an octave below the organ score, as guitar music normally does. The bass guitar needs a low B string (a five-string bass): the ground ends on a low C in every statement, and it is played as written, never moved up.",
+    "Guitar 1 is in standard tuning; guitars 2 and 3 use drop D.",
+    "Where the pedal rests, the bass guitar plays the lowest manual line instead: the running tenor of variation 11 (bars 88-96), the tenor of variations 13 and 14 (bars 104-119, where its lowest notes carry the theme), the theme on the downbeats of variation 15 (bars 120-128), the manual bass's scale down to low C in bar 64 and its last four notes in bar 168, and the tenor's figuration in the fugue, bars 203-212.",
+    "In variation 17 the tenor's triplet run plunges below the guitar in bars 142-144; guitar 3 plays it an octave higher from bar 142 beat 3, where the run repeats a note, and the bass guitar plays its last two notes, the low C, with the pedal.",
+    "Guitar 2 also plays the short second alto voice of variation 16, and guitar 3 the lower manual voice's chord notes there, so the chords on the half-beat are complete.",
+    "The two appoggiaturas in the organ score (bars 146 and 148) are left out, and so is the tenor's low E-flat in the passacaglia's last chord (bar 168), which the soprano also has."
+  ],
+  "parts": [
+    {
+      "name": "Guitar 1",
+      "lines": [
+        "Soprano"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The soprano, which has the theme in variations 11 and 12."
+    },
+    {
+      "name": "Guitar 2",
+      "lines": [
+        "Alto",
+        "Second alto"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The alto, with the theme in variation 13, and the second alto voice of variation 16."
+    },
+    {
+      "name": "Guitar 3",
+      "lines": [
+        "Tenor 1-88:3",
+        "Tenor 97-104:3",
+        "Tenor 120-142:3.5",
+        "Tenor 142:3.5-144:2.8 8va",
+        "Tenor 145-203:2.5",
+        "Tenor 212:1.5-292",
+        "Manual bass 1-64:1.25",
+        "Manual bass 64:3.25-119",
+        "Manual bass 128:3-168:2.25",
+        "Manual bass 169-292"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The tenor and the lower manual voice; the bass guitar takes them where they sink below the guitar and the pedal rests."
+    },
+    {
+      "name": "Bass guitar",
+      "lines": [
+        "Pedal",
+        "Manual bass 64:1.25-64:3.25",
+        "Tenor 88:3-96",
+        "Tenor 104:3-119",
+        "Manual bass 120-128:3",
+        "Tenor 144:2.8-144",
+        "Manual bass 168:2.25-168",
+        "Tenor 203:2.5-212:1.5"
+      ],
+      "tuning": "bass-5",
+      "octave_shift": -1,
+      "max_fret": 17,
+      "reason": "The pedal line with the ground; where the pedal rests, the lowest manual line."
+    }
+  ],
+  "edition": {
+    "title": "Passacaglia and Fugue",
+    "subtitle": "in C minor, BWV 582",
+    "composer": "Johann Sebastian Bach",
+    "dates": "1685–1750",
+    "arranged": "arranged for three guitars and bass guitar",
+    "short_title": "Bach  ·  Passacaglia and Fugue in C minor, BWV 582",
+    "source": "Notes from the Mutopia Project, piece 741 (typeset by Urs Metzger from the C. F. Peters edition), public domain",
+    "subject": [
+      {
+        "name": "theme",
+        "heading": "The theme in the passacaglia",
+        "line": "Pedal",
+        "at": "0:1",
+        "notes": 15,
+        "key": "C minor",
+        "loose": true,
+        "within": "0-168",
+        "also": [
+          {
+            "line": "Pedal",
+            "at": "40:3.5",
+            "key": "C minor"
+          },
+          {
+            "line": "Pedal",
+            "at": "64:3",
+            "key": "C minor"
+          },
+          {
+            "line": "Pedal",
+            "at": "72:3.25",
+            "key": "C minor"
+          },
+          {
+            "line": "Pedal",
+            "at": "80:3",
+            "key": "C minor"
+          },
+          {
+            "line": "Alto",
+            "at": "104:3",
+            "key": "C minor"
+          },
+          {
+            "line": "Tenor",
+            "at": "112:3",
+            "key": "C minor"
+          },
+          {
+            "line": "Manual bass",
+            "at": "121:1",
+            "key": "C minor"
+          },
+          {
+            "line": "Pedal",
+            "at": "144:3.5",
+            "key": "C minor"
+          }
+        ]
+      },
+      {
+        "name": "subject",
+        "heading": "Subject entries in the fugue",
+        "line": "Alto",
+        "at": "169:1",
+        "notes": 6,
+        "key": "C minor",
+        "within": "169-292"
+      }
+    ],
+    "preface": [
+      {
+        "heading": "The piece",
+        "text": [
+          "Bach wrote the Passacaglia and Fugue as a young organist, probably between 1706 and 1713. A passacaglia is a set of variations over a repeating bass, and Bach's bass is eight bars long: the first half of it comes from a trio “en passacaille” by the French organist André Raison (1688). The theme sounds first alone in the pedal, then twenty more times while the music above it builds up to five voices.",
+          "In the middle the theme climbs out of the pedal. Variations 11 and 12 put it in the soprano, variation 13 in the alto, variation 14 hides it in the lowest notes of broken chords, and variation 15 sounds it note by note on the downbeats, before the pedal takes it back for the last five variations.",
+          "The fugue follows without a break. Its subject is the first half of the theme, and two countersubjects go with it: a line of off-beat eighths and a line of running sixteenths. The subject comes twelve times, in C minor, G minor, E-flat major, B-flat major and F minor, before a Neapolitan chord and a final cadence in C major. At a quarter of 66 the whole piece lasts about thirteen minutes."
+        ]
+      },
+      {
+        "heading": "The arrangement",
+        "text": [
+          "Guitar 1 plays the soprano, guitar 2 the alto, guitar 3 the tenor and the lower manual voice, and the bass guitar the organ's pedal line. Everything sounds an octave below the organ score, as guitar music normally does.",
+          "The bass guitar needs a low B string. The theme ends on a low C in every statement, and moving that C up an octave would change the theme each time, so a five-string bass plays it as written.",
+          "Where the pedal rests and the lowest manual line sinks below the guitars, the bass guitar plays that line instead: in variations 11, 13, 14 and 15, in a scale down to low C in bar 64, and in the fugue's tenor in bars 203–212. Each hand-over is cued in the score. In variation 17 guitar 3 takes the end of the tenor's plunging triplet run up an octave, from the point where it repeats a note. Every statement of the theme and every entry of the fugue subject stays whole on one instrument; the tables show which."
+        ]
+      }
+    ],
+    "performance": [
+      "Feel the passacaglia in three, with the theme's long notes as an anchor: whoever has the theme leads, and the others fit around it. The variations run into each other; keep one tempo from the first statement to the end of the fugue, and let only the last bars broaden. The bass guitar's low C is the B string's first fret. The “tr” marks are short trills from the note above; the zigzag is a mordent: the note, the note below and the note again, on the beat."
+    ]
+  }
+}

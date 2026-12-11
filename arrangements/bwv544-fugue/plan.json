@@ -1,0 +1,95 @@
+{
+  "title": "Fugue in B minor, BWV 544",
+  "bpm": 66,
+  "credit": "notes from the Mutopia Project edition (CC BY-SA 3.0)",
+  "notes": [
+    "Four voices, four players: each instrument keeps one voice of the fugue, so every entry of the subject stays with one player.",
+    "Everything sounds an octave below the organ score, as guitar music normally does; the bass guitar plays the pedal line at the weight of a 16-foot stop.",
+    "Guitars 1 and 2 are in standard tuning. Guitar 3 uses drop D for the tenor's low notes; in four places (bars 10, 24, 69, 79) the tenor touches C-sharp, a semitone lower still, and just that note moves up an octave.",
+    "The bass guitar is a 4-string tuned to drop D (D A D G), so every pedal note and the tenor's low D in bar 47 can be played as written.",
+    "The pedal is silent in bars 29-60 and again in bars 73-75. There the tenor is the bass line and goes far below the guitars, so the bass guitar takes it over (from bar 30, once the tenor has finished its entry, to bar 60 beat 4; and from bar 73 beat 2 to bar 75 beat 3) and guitar 3 rests.",
+    "Tempo is a calm quarter note = 66, which suits the even eighth notes of the subject."
+  ],
+  "parts": [
+    {
+      "name": "Guitar 1",
+      "lines": [
+        "Soprano"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The soprano voice."
+    },
+    {
+      "name": "Guitar 2",
+      "lines": [
+        "Alto"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The alto voice."
+    },
+    {
+      "name": "Guitar 3",
+      "lines": [
+        "Tenor 1-30:1.5",
+        "Tenor 60:4-73:2",
+        "Tenor 75:3.25-88"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The tenor voice; hands it to the bass guitar in bars 30–60 and 73–75, while the pedal rests and the tenor is the bass line."
+    },
+    {
+      "name": "Bass guitar",
+      "lines": [
+        "Pedal",
+        "Tenor 30:1.5-60:4",
+        "Tenor 73:2-75:3.25"
+      ],
+      "tuning": "bass-drop-d",
+      "octave_shift": -1,
+      "max_fret": 17,
+      "reason": "The pedal line, plus the tenor while the pedal rests (bars 30–60 and 73–75)."
+    }
+  ],
+  "edition": {
+    "title": "Fugue in B minor",
+    "subtitle": "BWV 544  ·  pro Organo pleno",
+    "composer": "Johann Sebastian Bach",
+    "dates": "1685–1750",
+    "arranged": "arranged for three guitars and bass guitar",
+    "short_title": "Bach  ·  Fugue in B minor, BWV 544",
+    "source": "Notes from the Mutopia Project edition no. 1624 (Urs Metzger, after Peters 8657), CC BY-SA 3.0",
+    "subject": {
+      "line": "Alto",
+      "at": "1:1",
+      "notes": 13,
+      "key": "B minor"
+    },
+    "preface": [
+      {
+        "heading": "The piece",
+        "text": [
+          "Unusually among Bach's great organ preludes and fugues, the Prelude and Fugue in B minor survives in his own fair copy, headed “pro Organo pleno”: for full organ. Its paper and handwriting place it in his Leipzig years, between 1727 and 1731.",
+          "In 1998 Gilles Cantagrel suggested that it might be the organ music played at the memorial service for Electress Christiane Eberhardine in October 1727, for which Bach wrote the funeral ode BWV 198; accounts of the service mention organ music before and after it. It is an attractive idea, but no more than that.",
+          "The fugue is calmer than the prelude: four voices, 88 bars, and a subject that walks up and down the B minor scale in even eighth notes. In the middle (bars 29–60) the pedal falls silent and the three upper voices carry on alone, taking the subject through E minor, C-sharp major and D major. Near the end the pedal states it three times in a row, in F-sharp minor, B minor and E minor. At 66 beats a minute the fugue lasts a little over five minutes."
+        ]
+      },
+      {
+        "heading": "The arrangement",
+        "text": [
+          "Each voice has its own player, so every entry of the subject stays with one instrument: guitar 1 plays the soprano, guitar 2 the alto, guitar 3 the tenor, and the bass guitar the organ's pedal line. Everything sounds an octave below the organ score, as guitar music normally does.",
+          "Guitars 1 and 2 stay in standard tuning. Guitar 3 tunes to drop D for the tenor's low notes, and the bass guitar to drop D so that it can play every note as written.",
+          "While the pedal is silent (bars 29–60, and again in bars 73–75) the tenor becomes the bass line and sinks far below the guitars, so once the tenor has finished its entry in bar 30 the bass guitar takes it over and guitar 3 rests; each hand-over is cued in the score. In four places (bars 10, 24, 69 and 79) the tenor touches C-sharp, a semitone below guitar 3's lowest string, and there just that note moves up an octave."
+        ]
+      }
+    ],
+    "performance": [
+      "Fingerings stay low on the neck: frets 0–8 for guitar 1, 0–5 for guitar 2 and 0–6 for guitar 3; the bass goes above the 12th fret only in bar 52. Keep the eighth notes even and unhurried, and let each entry of the subject sing out over the other voices. Begin trills on the upper note, as was usual in Bach's time, and hold the last chord together under the fermata."
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+google-genai>=1.0
+homr>=0.7
+music21>=9.0
+pymupdf>=1.24
+PyQt5>=5.15
+reportlab>=4.0

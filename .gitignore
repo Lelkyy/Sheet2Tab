@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# generated runs and downloaded sheet music
+output/
+input/*.pdf
+
+# course submission drafts, video materials, local tool files
+gradescope-answers.txt
+final-project-submission.txt
+video/
+.agents/
+.claude/
+skills-lock.json

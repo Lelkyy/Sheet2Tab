@@ -1,0 +1,100 @@
+{
+  "title": "Fugue in G minor, BWV 542 (\"Great\")",
+  "bpm": 72,
+  "credit": "notes from the Mutopia Project edition (public domain)",
+  "notes": [
+    "Four voices, four players: each guitar keeps one voice of the fugue, so every entry of the subject stays with one player and the counterpoint isn't squeezed into chords.",
+    "Everything sounds an octave lower than the organ score's written pitch. That's how guitars normally read music (written an octave above how they sound), and the bass guitar's pedal part sounds like an organ's 16-foot pedal stop.",
+    "Guitars 2 and 3 use drop D (sixth string down to D): the alto and tenor reach the low D, the dominant of G minor, which standard tuning can't play.",
+    "The bass guitar is a 4-string tuned to drop D (D A D G), so the many low D pedal notes are open strings. Three low Cs (bars 57, 72, 90) are below its range and move up an octave; a 5-string bass (tuning \"bass-5\") could play them as written.",
+    "The alto and tenor dive into bass territory in exactly the places the organ pedal rests, so the bass guitar takes over those stretches: the tenor in bars 37-43 (from the upbeat of its entry in bar 36) and 94-110, and the alto in bars 44-54 and 63-64 (in bars 63-64 the bass plays the alto's run over the pedal's last notes, as double stops). Each hand-over happens where the line passes naturally from the pedal to the other voice.",
+    "Guitar 1 leaves out one inner note of a chord in bar 114 (an A that guitar 3 plays an octave lower at the same moment), since the chord is too wide for one hand.",
+    "Tempo is set to a steady quarter note = 72 so the sixteenth-note runs stay clean; organists often take it faster."
+  ],
+  "parts": [
+    {
+      "name": "Guitar 1",
+      "lines": [
+        "Soprano"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The soprano voice, including the inner notes of the closing chords."
+    },
+    {
+      "name": "Guitar 2",
+      "lines": [
+        "Alto 1-43",
+        "Alto 54:4.5-63:4",
+        "Alto 65-115"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The alto voice; rests in bars 44–54 and 63–64 while the bass guitar plays the alto's low arpeggios."
+    },
+    {
+      "name": "Guitar 3",
+      "lines": [
+        "Tenor 1-36:4.5",
+        "Tenor 44-93",
+        "Tenor 110:3-115"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The tenor voice; hands it to the bass guitar in bars 37–43 and 94–110, where the tenor is the bass line."
+    },
+    {
+      "name": "Bass guitar",
+      "lines": [
+        "Pedal",
+        "Tenor 36:4.5-43",
+        "Alto 44-54:4.5",
+        "Alto 63:4-64",
+        "Tenor 94-110:3"
+      ],
+      "tuning": "bass-drop-d",
+      "octave_shift": -1,
+      "max_fret": 17,
+      "reason": "The pedal line, plus whichever voice is the bass while the pedal rests."
+    }
+  ],
+  "edition": {
+    "title": "Fugue in G minor",
+    "subtitle": "BWV 542  ·  “The Great”",
+    "composer": "Johann Sebastian Bach",
+    "dates": "1685–1750",
+    "arranged": "arranged for three guitars and bass guitar",
+    "short_title": "Bach  ·  Fugue in G minor, BWV 542",
+    "source": "Notes from the Mutopia Project edition (no. 984, public domain), typeset by Urs Metzger after C. F. Peters, Leipzig",
+    "subject": {
+      "line": "Soprano",
+      "at": "1:2.5",
+      "notes": 14,
+      "key": "G minor"
+    },
+    "preface": [
+      {
+        "heading": "The piece",
+        "text": [
+          "The Fugue in G minor is one of Bach's best-loved organ works. It is usually played after the Fantasia in G minor, and the pair is catalogued together as BWV 542, but no autograph survives and the fugue often circulated in manuscript on its own. The nickname “Great” tells it apart from the shorter “Little” Fugue in G minor, BWV 578.",
+          "It is often linked to Bach's visit to Hamburg in 1720, when he applied to be organist of St. James' Church and played for the elderly Johann Adam Reincken. The subject is thought to come from a Dutch song, perhaps a compliment to the Dutch-born Reincken, though neither the story nor the date is certain.",
+          "The fugue has four voices and runs to 115 bars. Its long subject turns around the G minor chord, leaps up an octave and runs on in sixteenth notes. It is heard 17 times, travelling through D minor, B-flat major, F major, C minor and E-flat major; the last four entries are all back in G minor. At 72 beats a minute the fugue lasts about six and a half minutes."
+        ]
+      },
+      {
+        "heading": "The arrangement",
+        "text": [
+          "Each voice has its own player, so every entry of the subject stays with one instrument and the counterpoint is never squeezed into chords: guitar 1 plays the soprano, guitar 2 the alto, guitar 3 the tenor, and the bass guitar the organ's pedal line.",
+          "Everything sounds an octave below the organ score, as guitar music normally does, which gives the bass guitar the weight of a 16-foot pedal stop. Guitars 2 and 3 tune to drop D so that the alto and tenor can reach their low D.",
+          "Where the pedal rests (bars 37–54 and 94–110) the tenor, and then the alto, become the bass line and sink below the guitars' range, so the bass guitar takes over the lowest voice. It also plays the alto's low run in bars 63–64, over the pedal's last notes. Every hand-over is cued in the score. Only three low Cs in the bass (bars 57, 72 and 90) move up an octave; a five-string bass can play them as written."
+        ]
+      }
+    ],
+    "performance": [
+      "Fingerings stay low on the neck: frets 0–8 for guitar 1 and 0–6 for guitars 2 and 3; the bass climbs above the 12th fret only in bar 49, and plays a few double stops in bars 63–64. Bring out each subject entry and let the other voices sit a little behind it. Begin trills on the upper note, as was usual in Bach's time, and hold the last chord together under the fermata."
+    ]
+  }
+}

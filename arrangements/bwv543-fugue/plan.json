@@ -1,0 +1,99 @@
+{
+  "title": "Fugue in A minor, BWV 543",
+  "bpm": 84,
+  "credit": "notes from Tobis Notenarchiv (Quelle: www.tobis-notenarchiv.de), CC BY-NC-SA 4.0",
+  "notes": [
+    "Four voices, four players: each instrument keeps one voice of the fugue, so every entry of the subject stays with one player.",
+    "Everything sounds an octave below the organ score, as guitar music normally does; the bass guitar plays the pedal line at the weight of a 16-foot stop.",
+    "Guitars 1 and 2 are in standard tuning. Guitar 3 uses drop D for the tenor's low D and E-flat.",
+    "The pedal is silent for 43 bars in the middle (bars 52-94). The tenor sinks below the guitars there, down to G, so the bass guitar plays it from bar 51 to bar 78; the tenor then rests until its entry in bar 96.",
+    "In bars 115-118 the pedal has only a quarter note every half bar, so the bass guitar plays the tenor's broken chords over it as well; in bars 127-128 it takes the tenor's run down to G-sharp, between two pedal notes.",
+    "Four low notes of the tenor in bars 119-122 are played an octave up on guitar 3, and one low C in the pedal (bar 118) an octave up on the bass. A 5-string bass (tuning \"bass-5\") can play that C as written.",
+    "Tempo is a dotted quarter = 56 (quarter = 84): steady enough for the sixteenths to stay clean on guitar. Organists often take it faster."
+  ],
+  "parts": [
+    {
+      "name": "Guitar 1",
+      "lines": [
+        "Soprano"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The soprano voice, with the subject at the start and the run of the closing bars."
+    },
+    {
+      "name": "Guitar 2",
+      "lines": [
+        "Alto"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The alto voice, plus the inner notes of the last chords."
+    },
+    {
+      "name": "Guitar 3",
+      "lines": [
+        "Tenor 1-50",
+        "Tenor 79-114",
+        "Tenor 119-126",
+        "Tenor 128:1.5-151"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The tenor voice; hands it to the bass guitar in bars 51–78, 115–118 and 127–128, where it goes below the guitar."
+    },
+    {
+      "name": "Bass guitar",
+      "lines": [
+        "Pedal",
+        "Tenor 51-78",
+        "Tenor 115-118",
+        "Tenor 127-128:1.5"
+      ],
+      "tuning": "bass-drop-d",
+      "octave_shift": -1,
+      "max_fret": 17,
+      "reason": "The pedal line, plus the tenor in bars 51–78 (while the pedal rests), 115–118 and 127–128."
+    }
+  ],
+  "edition": {
+    "title": "Fugue in A minor",
+    "subtitle": "BWV 543",
+    "composer": "Johann Sebastian Bach",
+    "dates": "1685–1750",
+    "arranged": "arranged for three guitars and bass guitar",
+    "short_title": "Bach  ·  Fugue in A minor, BWV 543",
+    "source": "Notes from Tobis Notenarchiv's engraving (Quelle: www.tobis-notenarchiv.de), CC BY-NC-SA 4.0",
+    "subject": {
+      "line": "Soprano",
+      "at": "1:1",
+      "notes": 18,
+      "key": "A minor",
+      "loose": true
+    },
+    "preface": [
+      {
+        "heading": "The piece",
+        "text": [
+          "Bach's Prelude and Fugue in A minor probably dates from his years as court organist at Weimar (1708–1713). No autograph survives; the main copies come from the Berlin circle of C. P. E. Bach and Johann Kirnberger. An earlier version, BWV 543a, has a different prelude but the same fugue.",
+          "The fugue's subject is a long chain of sixteenths in 6/8: a turn around A, a falling and rising arpeggio, and a sequence that keeps a repeated upper note over a falling bass. It has often been compared with Bach's harpsichord fugue in A minor, BWV 944, though the likeness is disputed. Liszt transcribed the pair for piano, and Mendelssohn, Liszt and Clara Schumann all played the fugue.",
+          "The fugue has four voices and runs to 151 bars. The pedal enters last in the exposition, off the beat, in bar 26. In the middle the pedal is silent for 43 bars (52–94), while the tenor brings the subject in E minor, starting with a new head. From bar 95 the entries come closer together. The close is one of Bach's most toccata-like: a long pedal point, seven bars of pedal arpeggios, four of them for the pedal alone, then a run in demisemiquavers and a final chord without a major third. At a dotted quarter of 56 the fugue lasts about five and a half minutes."
+        ]
+      },
+      {
+        "heading": "The arrangement",
+        "text": [
+          "Each voice has its own player, so every entry of the subject stays with one instrument: guitar 1 plays the soprano, guitar 2 the alto, guitar 3 the tenor, and the bass guitar the organ's pedal line. Everything sounds an octave below the organ score, as guitar music normally does.",
+          "Guitars 1 and 2 stay in standard tuning. Guitar 3 tunes to drop D for the tenor's low D and E-flat, and the bass guitar to drop D for the pedal's low notes.",
+          "While the pedal is silent in the middle of the fugue, the tenor becomes the bass line and sinks to G, below any guitar, so the bass guitar plays it from bar 51 to bar 78 and guitar 3 rests until the tenor's entry in bar 96. The bass also takes the tenor's broken chords in bars 115–118, over its own sparse pedal notes, and the tenor's run down to G-sharp in bars 127–128. Each hand-over is cued in the score. Apart from doubled low notes in the last chord, only five notes move up an octave: four of the tenor in bars 119–122 and one low C in the pedal (bar 118)."
+        ]
+      }
+    ],
+    "performance": [
+      "Fingerings stay low on the neck: frets 0–8 for guitar 1, 0–5 for guitar 2 and 0–6 for guitar 3 (only its last chord reaches the 10th fret); the bass stays within the first ten frets. Feel the 6/8 in two beats of a dotted quarter and keep the sixteenths even. The zigzag over a note is a mordent: a quick main note, neighbour, main note, on the beat (with a stroke through it, the neighbour is the note below). Take the run of bars 146–150 freely, like a cadenza, and hold the last chord under the fermata."
+    ]
+  }
+}

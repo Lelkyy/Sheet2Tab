@@ -1,0 +1,113 @@
+{
+  "title": "Fugue in G minor, BWV 578",
+  "bpm": 72,
+  "credit": "notes from Tobis Notenarchiv (Quelle: www.tobis-notenarchiv.de), CC BY-NC-SA 4.0",
+  "notes": [
+    "Four voices, four players: each instrument keeps one voice of the fugue, as in the organ score.",
+    "Everything sounds an octave below the organ score, as guitar music normally does; the bass guitar plays the pedal line at the weight of a 16-foot stop.",
+    "Guitar 1 is in standard tuning. Guitars 2 and 3 use drop D: guitar 2 for the low D and E-flat of the alto's broken chords in bars 56-57, guitar 3 for the tenor's low notes.",
+    "Where the pedal rests and the tenor goes below the guitars, the bass guitar plays the tenor: bars 23-24, 32-33 (the cadence into B-flat) and 55-58 (where the tenor is the bass of a falling sequence). In bar 55 the pedal's C is shortened to an eighth so the bass can go straight on with the tenor.",
+    "Two entries of the subject pass from one voice to another, as Bach wrote them: the tenor begins one in bar 25 and the soprano finishes it; the alto begins one in bar 33 and the tenor finishes it. They pass between players the same way.",
+    "The pedal's two low Cs (bars 49 and 51) are below a drop-D bass and are played an octave up. A 5-string bass (tuning \"bass-5\") can play them as written."
+  ],
+  "parts": [
+    {
+      "name": "Guitar 1",
+      "lines": [
+        "Soprano"
+      ],
+      "tuning": "standard",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The soprano voice, which opens the fugue with the subject alone."
+    },
+    {
+      "name": "Guitar 2",
+      "lines": [
+        "Alto"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The alto voice; drop D for the low notes of its broken chords in bars 56–57."
+    },
+    {
+      "name": "Guitar 3",
+      "lines": [
+        "Tenor 1-22",
+        "Tenor 24:3-32:4",
+        "Tenor 33:3.5-55:1.5",
+        "Tenor 59-68"
+      ],
+      "tuning": "drop-d",
+      "octave_shift": -1,
+      "max_fret": 12,
+      "reason": "The tenor voice; hands it to the bass guitar in bars 23–24, 32–33 and 55–58, where it goes below the guitar."
+    },
+    {
+      "name": "Bass guitar",
+      "lines": [
+        "Pedal",
+        "Tenor 23-24:3",
+        "Tenor 32:4-33:3.5",
+        "Tenor 55:1.5-58"
+      ],
+      "tuning": "bass-drop-d",
+      "octave_shift": -1,
+      "max_fret": 17,
+      "reason": "The pedal line, plus the tenor in bars 23–24, 32–33 and 55–58, while the pedal rests."
+    }
+  ],
+  "edition": {
+    "title": "Fugue in G minor",
+    "subtitle": "BWV 578",
+    "composer": "Johann Sebastian Bach",
+    "dates": "1685–1750",
+    "arranged": "arranged for three guitars and bass guitar",
+    "short_title": "Bach  ·  Fugue in G minor, BWV 578",
+    "source": "Notes from Tobis Notenarchiv's engraving (Quelle: www.tobis-notenarchiv.de), CC BY-NC-SA 4.0",
+    "subject": {
+      "line": "Soprano",
+      "at": "1:1",
+      "notes": 20,
+      "key": "G minor",
+      "also": [
+        {
+          "line": "Tenor",
+          "at": "25:1",
+          "key": "G minor",
+          "then": "Soprano",
+          "from": "26:3"
+        },
+        {
+          "line": "Alto",
+          "at": "33:1",
+          "key": "B-flat major",
+          "then": "Tenor",
+          "from": "35:1"
+        }
+      ]
+    },
+    "preface": [
+      {
+        "heading": "The piece",
+        "text": [
+          "Bach wrote this fugue as a young organist at Arnstadt (1703–1707). It stands alone, without a prelude. Early editors called it the “Little” fugue to tell it apart from the later, longer and harder Fantasia and Fugue in the same key, BWV 542, the “Great”. It has become one of Bach's best-known tunes: Leopold Stokowski orchestrated it, and its opening has found its way into rock and metal songs.",
+          "The subject is four and a half bars long and gathers speed as it goes: it opens in slow notes that spell out the key (G, D, B-flat, A), moves on in eighths and ends in a run of sixteenths. Between the entries, Bach passes a short figure between two voices, an upbeat that leaps up a fourth and falls back step by step, in the manner of Corelli.",
+          "The fugue has four voices and runs to 68 bars of 4/4. The exposition brings the subject in the soprano, alto, tenor and, in bar 17, the pedal. Twice a voice begins the subject and another finishes it: in bar 25 the tenor starts it and the soprano carries it on, and in bar 33 the alto starts it in B-flat major, its first leap turned downward, and the tenor completes it. Then the pedal has it in B-flat major (bar 41), the soprano in C minor (bar 50), and the pedal brings the last entry in G minor (bar 63). The fugue ends on a G major chord. At a quarter of 72 it lasts just under four minutes."
+        ]
+      },
+      {
+        "heading": "The arrangement",
+        "text": [
+          "Each voice has its own player: guitar 1 plays the soprano, guitar 2 the alto, guitar 3 the tenor and the bass guitar the organ's pedal line. Everything sounds an octave below the organ score, as guitar music normally does.",
+          "Guitar 1 stays in standard tuning. Guitars 2 and 3 tune to drop D for the alto's and tenor's low notes, and the bass guitar to drop D as well.",
+          "Where the pedal rests and the tenor sinks below the guitars, the bass guitar plays the tenor: bars 23–24, the cadence into bar 33, and bars 55–58, where the tenor is the bass of a falling sequence. Each hand-over is cued in the score. The two entries that pass from one voice to another pass between players too, as the table shows. Only the pedal's two low Cs (bars 49 and 51) move up an octave; a 5-string bass can play them as written."
+        ]
+      }
+    ],
+    "performance": [
+      "All four parts stay within the first eight frets. Count four steady beats to the bar and keep the sixteenths even, so the subject sings over the running parts whichever player has it. The zigzag over a note is an upper mordent: the note, the note above it and the note again, quick and on the beat. In bars 23–24, 32–33 and 55–58 the bass guitar plays the tenor's line; play it as lightly as the guitars do. Hold the last chord under the fermata: guitar 3's B natural turns it to G major."
+    ]
+  }
+}
